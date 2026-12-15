@@ -1,0 +1,16 @@
+Flask==3.1.0
+Flask-SQLAlchemy==3.1.1
+Flask-Migrate==4.1.0
+Flask-JWT-Extended==4.7.1
+Flask-SocketIO==5.5.1
+Flask-CORS==5.0.1
+SQLAlchemy==2.0.38
+PyMySQL==1.1.1
+cryptography==44.0.1
+marshmallow==3.26.1
+python-dotenv==1.0.1
+argon2-cffi==23.1.0
+segno==1.6.1
+PyMuPDF==1.25.3
+Pillow==11.1.0
+pytest==8.3.4
